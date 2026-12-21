@@ -6,7 +6,7 @@ require (
 	github.com/containerd/nerdctl/mod/tigron v0.0.0-20260212081135-61a62f37ccbf
 	github.com/mycophonic/agar v0.1.5
 	github.com/mycophonic/primordium v0.15.0
-	github.com/urfave/cli/v3 v3.7.0
+	github.com/urfave/cli/v3 v3.15.2
 )
 
 require (
